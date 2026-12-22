@@ -48,4 +48,6 @@ nem clicar em "Enviar". A lista de teclas liberadas é fixa no código (`locked_
 Dica: renomeie o exe para algo sem graça (ex.: `RuntimeBroker64.exe`) se quiser que nem o nome entregue.
 
 ## Build
+Exe pronto: `trava-pc.exe` na raiz do repositório (ou na página de Releases).
+
 `cargo build --release` → `target/release/trava-pc.exe` (~220 KB, sem dependências).
